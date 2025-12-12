@@ -1,0 +1,68 @@
+openapi: 3.0.0
+info:
+  title: Textbook Generation API
+  version: 1.0.0
+paths:
+  /textbooks:
+    post:
+      summary: Generate a new textbook
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                topic:
+                  type: string
+      responses:
+        '200':
+          description: A new textbook has been generated.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Textbook'
+  /textbooks/{textbookId}:
+    put:
+      summary: Update a textbook
+      parameters:
+        - name: textbookId
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Textbook'
+      responses:
+        '200':
+          description: The textbook has been updated.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Textbook'
+components:
+  schemas:
+    Textbook:
+      type: object
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        chapters:
+          type: array
+          items:
+            $ref: '#/components/schemas/Chapter'
+    Chapter:
+      type: object
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+        content:
+          type: string

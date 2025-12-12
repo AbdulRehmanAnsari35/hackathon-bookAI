@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Mission Statement**: Does this feature align with the project's mission?
+- [ ] **Vision**: Does this feature contribute to the long-term vision?
+- [ ] **Goals & Outcomes**: Does this feature meet the defined goals and learning outcomes?
+- [ ] **Book Architecture**: Does this feature adhere to the established book architecture?
+- [ ] **Technical Requirements**: Does this feature meet the mandatory technical requirements?
+- [ ] **Success Metrics**: Does this feature contribute to the success metrics?
 
 ## Project Structure
 
